@@ -2,9 +2,9 @@
 
 **Computer Engineering student at Gazi University** · Ankara, Türkiye
 
-I build practical software end to end: from data and machine learning prototypes to offline-first web apps and native iOS. I'm especially interested in **financial technology**: software that helps people understand and manage their money. I also work on hardware-near software as a member of an unmanned surface vehicle team.
+I'm focused on **embedded systems**: software that runs close to the hardware, talks to sensors and keeps working under tight constraints. I work on hardware-near software as a member of an unmanned surface vehicle (USV) team, and I build practical software end to end, from sensor-data machine learning prototypes to native iOS and macOS apps.
 
-I'm currently looking for **internship opportunities in software development and fintech**.
+I'm currently looking for **internship opportunities in embedded systems and firmware development**.
 
 ---
 
@@ -12,6 +12,7 @@ I'm currently looking for **internship opportunities in software development and
 
 | Project | What it does | Stack |
 |---|---|---|
+| 🏢 **[Han](https://github.com/mirzayildiran/han-office)** | A live isometric office that shows AI coding agents at work. A background collector detects running agents from the OS process table, reads usage limits and publishes state to a file-based status bus; a state machine with debounce moves each agent between working, idle, break and asleep. Runs as launchd services with a native macOS app. | JavaScript · three.js · Bash · Python · Swift · launchd |
 | 💳 **[Kart Limitlerim](https://github.com/mirzayildiran/kart-limitlerim)** · [live](https://mirzayildiran.github.io/kart-limitlerim/) | Personal finance PWA that shows how much you can really spend across credit cards, overdraft (KMH) and cash. Tracks limits, minimum payments, installments and recurring payments, and projects interest costs. Offline-first: all data stays on the device. | TypeScript · Preact · Vite · IndexedDB · Playwright · GitHub Actions |
 | ❄️ **[Refrigeration Fault Prediction](https://github.com/mirzayildiran/sogutma-ariza-tahmini)** | Predictive maintenance prototype that detects faults in cold rooms before they happen: anomaly detection, fault classification and time-to-failure estimation on sensor data, with a monitoring dashboard and REST API. | Python · scikit-learn · FastAPI · Streamlit · Docker |
 | 📱 **4 Kasım** *(in development)* | Native iPhone & iPad app that gives couples a private shared space: daily questions, two-player card games and shared study sessions, with a server-enforced "answer to unlock" flow. | Swift · SwiftUI · WidgetKit · Next.js · Supabase · PostgreSQL |
@@ -19,11 +20,11 @@ I'm currently looking for **internship opportunities in software development and
 ### 🔧 Tech Stack
 
 **Languages:**
+![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-F05138?style=flat-square&logo=swift&logoColor=white)
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
 
 **Frameworks & tools:**
@@ -40,10 +41,11 @@ I'm currently looking for **internship opportunities in software development and
 
 ### 🎯 Interests
 
-- Fintech and banking technology
+- Embedded systems, firmware and hardware-near software
+- Sensors, real-time data and predictive maintenance
+- Unmanned and autonomous vehicles
 - Machine learning for real-world data (anomaly detection, forecasting)
-- Mobile and offline-first web apps
-- Embedded systems and hardware-near software
+- Native mobile and desktop apps
 
 ### 💼 Experience & Leadership
 
